@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1024902009122",
+    "project_id": "live-exam-5dded",
+    "storage_bucket": "live-exam-5dded.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024902009122:android:53e8457c008d955be0d57b",
+        "android_client_info": {
+          "package_name": "com.example.live_exam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAcMSvwJr-c-q0OvmMurOrYX9vM96QRtc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
